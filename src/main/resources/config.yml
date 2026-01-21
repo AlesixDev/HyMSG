@@ -1,0 +1,40 @@
+# HyMSG Configuration File
+# Plugin for private messaging in Hytale
+
+# Message format configurations
+# Available placeholders: {sender}, {receiver}, {message}
+senderFormat: "[Me -> {receiver}] {message}"
+receiverFormat: "[{sender} -> Me] {message}"
+
+# Color configuration for message parts
+colors:
+  brackets: "gray"
+  sender: "aqua"
+  receiver: "aqua"
+  me: "yellow"
+  console: "dark_red"
+  arrow: "gray"
+  messageText: "white"
+
+# System messages configuration
+messages:
+  prefix: "[HyMSG] "
+  playerNotFound: "Player {player} not found or is offline."
+  cannotMessageSelf: "You cannot send a message to yourself."
+  noReplyTarget: "You don't have anyone to reply to."
+  messageUsage: "Usage: /msg <player> <message>"
+  replyUsage: "Usage: /r <message>"
+  configReloaded: "Configuration reloaded successfully!"
+  noPermission: "You don't have permission to use this command."
+  defaultConfigCreated: "Default config.yml created"
+  errorCreatingConfig: "Error creating config file, generating default"
+  errorLoadingConfig: "Error loading configuration: {error}"
+  configSaved: "Configuration saved successfully"
+  errorSavingConfig: "Error saving configuration: {error}"
+
+  # Colors for system messages
+  errorColor: "red"
+  successColor: "green"
+  infoColor: "yellow"
+
+# WARNING: The color system may cause problems, it will be patched in future updates.

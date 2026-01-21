@@ -1,0 +1,19 @@
+{
+  "Group": "dev.alesixdev",
+  "Name": "HyMSG",
+  "Version": "1.0.0",
+  "Description": "Private messaging plugin for Hytale with customizable message formats",
+  "Authors": [
+    {
+      "Name": "AlesixDev",
+      "Email": "",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "dev.alesixdev.hymsg.HyMSGPlugin"
+}
