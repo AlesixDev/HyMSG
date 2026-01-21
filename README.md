@@ -196,6 +196,7 @@ HyMSG/
 │       └── manifest.json                  # Plugin manifest
 ├── build.gradle                           # Build configuration
 └── README.md
+```
 ---
 
 ## 📞 Support
